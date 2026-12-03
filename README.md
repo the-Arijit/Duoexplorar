@@ -5,7 +5,7 @@
 ---
 
 ## 📥 Download Latest APK
-👉 **[Download OpenCircle APK (Latest Release)](https://github.com/YOUR_GITHUB_USERNAME/OpenCircle/releases/latest)**
+👉 **[Download OpenCircle APK (Latest Release)](https://github.com/the-Arijit/OpenCircle/releases/latest)**
 
 *(No Play Store required — download the `.apk` from Releases and install directly on Android.)*
 
