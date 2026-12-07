@@ -1,11 +1,11 @@
-# 🔵 OpenCircle
+# 🔵 Duoexplorar
 
-**OpenCircle** by **Open-Developer** is a native Android social media application built with Kotlin & Jetpack Compose. Designed from the ground up to run smoothly **without Google Play Services**, it works seamlessly on both standard Android phones and Google-independent (de-Googled) devices.
+**Duoexplorar** by **Open-Developer** is a native Android social media application built with Kotlin & Jetpack Compose. Designed from the ground up to run smoothly **without Google Play Services**, it works seamlessly on both standard Android phones and Google-independent (de-Googled) devices.
 
 ---
 
 ## 📥 Download Latest APK
-👉 **[Download OpenCircle APK (Latest Release)](https://github.com/the-Arijit/OpenCircle/releases/latest)**
+👉 **[Download Duoexplorar APK (Latest Release)](https://github.com/the-Arijit/Duoexplorar/releases/latest)**
 
 *(No Play Store required — download the `.apk` from Releases and install directly on Android.)*
 
