@@ -20,14 +20,14 @@ Designed from the ground up to run smoothly **without Google Play Services**—w
 
 ## 📱 Screenshots
 
-| Onboarding | Profile | Feed & Posts |
-| :---: | :---: | :---: |
-| <img width="1080" height="2334" alt="Screenshot_20261225-114705_Duoexplorar" src="https://github.com/user-attachments/assets/42861615-4524-4b53-8fee-4ba7ba6a801b" />
-|
-| <img width="1080" height="2332" alt="Screenshot_20261225-114132_Duoexplorar" src="https://github.com/user-attachments/assets/0ea68a7b-bfb3-4d29-abaf-845b7085e10b" />
- width="240"/>
-| <img width="1080" height="2338" alt="Screenshot_20261225-114044_Duoexplorar" src="https://github.com/user-attachments/assets/9923de52-4a95-45ca-b22e-493ff64be338" />
-|
+### Profile
+<img width="320" alt="Duoexplorar Profile" src="https://github.com/user-attachments/assets/8567b2ed-b7ff-4591-8ef9-27d62fe034c4" />
+
+### Feed and Posts
+<img width="320" alt="Duoexplorar Feed and Posts" src="https://github.com/user-attachments/assets/e23d8311-1f20-4733-8e1a-647f23ab5d08" />
+
+### Settings
+<img width="320" alt="Duoexplorar Settings" src="https://github.com/user-attachments/assets/8ea4ed82-a8fb-4a51-ae74-78c9c63c5d6a" />
 
 ---
 
@@ -89,6 +89,10 @@ If you like **Duoexplorar**, consider giving the repository a ⭐ to support the
 
 This project is open source and licensed under the **[MIT License](LICENSE)**.
 ```[cite: 1, 2]
+
+
+
+
 
 ### One quick tip before you paste it
 Right now your repository doesn't show an `assets/` folder in the file list—create one (or upload your 3 screenshots anywhere in the repo) and match the `src="..."` paths in the table so none of the images show as broken links[cite: 2].
