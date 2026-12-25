@@ -21,13 +21,16 @@ Designed from the ground up to run smoothly **without Google Play Services**—w
 ## 📱 Screenshots
 
 ### Profile
-<img width="320" alt="Duoexplorar Profile" src="https://github.com/user-attachments/assets/8567b2ed-b7ff-4591-8ef9-27d62fe034c4" />
+<img width="1080" height="2332" alt="Screenshot_20261225-114132_Duoexplorar" src="https://github.com/user-attachments/assets/82b68a08-3fbc-4d4b-a7ae-097351772ecb" />
+ />
 
 ### Feed and Posts
-<img width="320" alt="Duoexplorar Feed and Posts" src="https://github.com/user-attachments/assets/e23d8311-1f20-4733-8e1a-647f23ab5d08" />
+<img width="320" alt="Duoexplorar Feed and Posts" src="<img width="1080" height="2338" alt="Screenshot_20261225-114044_Duoexplorar" src="https://github.com/user-attachments/assets/b730a5f2-bc65-4a74-b3aa-41248ada2a38" />
+ />
 
 ### Settings
-<img width="320" alt="Duoexplorar Settings" src="https://github.com/user-attachments/assets/8ea4ed82-a8fb-4a51-ae74-78c9c63c5d6a" />
+<img width="320" alt="Duoexplorar Settings" src=<img width="1080" height="2334" alt="Screenshot_20261225-114705_Duoexplorar" src="https://github.com/user-attachments/assets/66059a3a-d7b7-4bee-981b-aa059bcdd0a9" />
+ />
 
 ---
 
