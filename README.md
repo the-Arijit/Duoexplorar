@@ -23,12 +23,11 @@ Designed from the ground up to run smoothly **without Google Play Services**—w
 | Onboarding | Profile | Feed & Posts |
 | :---: | :---: | :---: |
 | <img width="1080" height="2334" alt="Screenshot_20261225-114705_Duoexplorar" src="https://github.com/user-attachments/assets/42861615-4524-4b53-8fee-4ba7ba6a801b" />
- widgh="240" /> |
- | <img width="1080" height="2332" alt="Screenshot_20261225-114132_Duoexplorar" src="https://github.com/user-attachments/assets/0ea68a7b-bfb3-4d29-abaf-845b7085e10b" />
- width="240"/> | <img width="1080" height="2338" alt="Screenshot_20261225-114044_Duoexplorar" src="https://github.com/user-attachments/assets/9923de52-4a95-45ca-b22e-493ff64be338" />
- width="240"/> |
-
-> *Tip: Upload your screenshots into an `assets/` folder in your repository and update the filenames above so they display cleanly side-by-side on both desktop and mobile.*
+|
+| <img width="1080" height="2332" alt="Screenshot_20261225-114132_Duoexplorar" src="https://github.com/user-attachments/assets/0ea68a7b-bfb3-4d29-abaf-845b7085e10b" />
+ width="240"/>
+| <img width="1080" height="2338" alt="Screenshot_20261225-114044_Duoexplorar" src="https://github.com/user-attachments/assets/9923de52-4a95-45ca-b22e-493ff64be338" />
+|
 
 ---
 
